@@ -97,11 +97,6 @@ const runCommand = async () => {
         '<span class="text-red-400">nice try. este incidente será reportado. 🔒</span>',
       )
       break
-    case 'cognipharma': // Easter Egg Exclusivo!
-      history.value.push(
-        '<span class="text-teal-400 font-bold">A processar candidatura...<br/>Analisando código... ✔️<br/>Perfil validado! Candidato pronto para a entrevista. 🚀</span>',
-      )
-      break
     default:
       history.value.push(`comando não encontrado: ${input}`)
   }

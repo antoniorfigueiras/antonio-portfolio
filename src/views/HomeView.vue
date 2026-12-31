@@ -10,10 +10,10 @@
       </p>
       <div class="text-zinc-600 dark:text-zinc-400 space-y-4 max-w-2xl leading-relaxed">
         <p>
-          Sou estudante finalista de Engenharia Informática no Politécnico de Leiria. Mais do que
-          decorar a framework do momento, o meu foco é perceber como o software funciona de ponta a
-          ponta — desde o desenho da base de dados e da API, até à interface que o utilizador final
-          vai usar.
+          Sou web developer na Goldpet e estou a terminar Engenharia Informática no Politécnico de
+          Leiria. Mais do que decorar a framework do momento, o meu foco é perceber como o software
+          funciona de ponta a ponta — desde o desenho da base de dados e da API, até à interface que
+          o utilizador final vai usar.
         </p>
         <p>
           Ao longo do curso, habituei-me a meter as mãos na massa com ecossistemas reais: a
@@ -261,13 +261,11 @@
         </svg>
       </div>
       <h2 class="text-3xl font-black text-zinc-900 dark:text-white tracking-tight mb-4">
-        Procuras reforçar a equipa?
+        Tens uma ideia ou um problema?
       </h2>
       <p class="text-zinc-600 dark:text-zinc-400 max-w-lg mx-auto mb-8 leading-relaxed">
-        Estou na reta final da licenciatura e à procura da oportunidade certa para iniciar a minha
-        carreira. Quero integrar um projeto onde possa aprender com malta mais experiente e
-        contribuir com bom código desde o primeiro dia. Se o meu perfil faz sentido para a tua
-        empresa, vamos falar!
+        Gosto de trocar ideias com quem também constrói coisas. Se tens um projeto em que eu possa
+        ajudar, ou só queres falar sobre um dos que estão aqui em cima, escreve-me.
       </p>
 
       <div class="flex flex-col sm:flex-row justify-center items-center gap-4">

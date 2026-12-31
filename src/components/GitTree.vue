@@ -66,7 +66,7 @@ const commits = [
     action: 'feat:',
     message: 'Engenharia Informática (Fase Final)',
     description:
-      'A concluir a Licenciatura no IPLeiria. Foco atual no desenvolvimento Full-Stack, integração de APIs REST e arquiteturas web escaláveis, preparando a entrada a full-time no mercado de trabalho.',
+      'A concluir a Licenciatura no IPLeiria. Foco atual no desenvolvimento Full-Stack, integração de APIs REST e arquiteturas web escaláveis.',
     skills: [
       'Vue.js',
       'React.js',
